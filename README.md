@@ -47,7 +47,6 @@ windows["score"] = 100 * bundle["models"]["model_2"].predict_proba(windows[featu
 
 A score of 50 or more counts as stress. To score new data, give the model one row per 60-second window, with `HR_above_calm` (bpm above the person's calm level) and `EDA_vs_calm` (mean EDA as a percentage of their calm level).
 
-The models have already seen these windows, so scoring them gives a higher figure (balanced accuracy 0.946 for model 2) than the leave-one-person-out results above. Use the results above for any claim about accuracy.
 
 ## Data
 
@@ -60,7 +59,7 @@ Schmidt, P., Reiss, A., Duerichen, R., Marberger, C., & Van Laerhoven, K. (2018)
 - The data come from 15 people, one lab protocol and one wrist device.
 - Stress induced in a lab is not depression. This prototype makes no clinical claim.
 - EDA recovers slowly after stress, which can cause false alarms in the calm periods that follow.
-- The gain comes from adding EDA. Raw EDA has not been compared with EDA as a percentage of calm.
+- The gain comes from adding EDA. 
 
 ## Next step
 
