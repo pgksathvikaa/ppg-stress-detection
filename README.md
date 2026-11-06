@@ -61,6 +61,4 @@ Schmidt, P., Reiss, A., Duerichen, R., Marberger, C., & Van Laerhoven, K. (2018)
 - EDA recovers slowly after stress, which can cause false alarms in the calm periods that follow.
 - The gain comes from adding EDA. 
 
-## Next step
 
-Compare the beat detection and the EDA features with NeuroKit2.
